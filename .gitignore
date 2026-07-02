@@ -1,0 +1,13 @@
+﻿# System files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Preview images
+preview-*.jpg
+
+# Extracted/converted images
+images/extracted_*
+
+# PowerPoint exports
+ppt/
